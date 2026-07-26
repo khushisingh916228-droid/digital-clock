@@ -1,2 +1,29 @@
-# digital-clock
-A responsive Digital Clock built using HTML, CSS, and JavaScript that displays the current time in real-time.
+# 🕐 Digital Clock
+
+A responsive Digital Clock built using **HTML, CSS, and JavaScript** that displays the current time in real-time.
+
+---
+
+## ✨ Features
+
+- Real-time updating clock (hours, minutes, seconds)
+- Clean, responsive design that works across screen sizes
+- Built with vanilla JavaScript — no external libraries
+
+---
+
+## 🛠️ Tech Stack
+
+- **HTML** — structure
+- **CSS** — styling and layout
+- **JavaScript** — real-time clock logic
+
+---
+
+## 📂 Project Structure
+```
+digital-clock/
+├── Digital World Clock/ # Project files (HTML, CSS, JS)
+├── LICENSE # MIT License
+└── README.md # Project documentation
+```
