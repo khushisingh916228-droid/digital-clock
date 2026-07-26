@@ -47,7 +47,7 @@ digital-clock/
 
 1. Clone the repository
 ```bash
-   git clone https://github.com/khushisingh916228-droid/digital-clock.git
+   https://github.com/khushisingh916228-droid/digital-clock.git
 ```
 2. Open `index.html` in your browser
 3. Select a timezone from the dropdown to view the live time and date
