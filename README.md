@@ -23,7 +23,9 @@ A responsive Digital Clock built using **HTML, CSS, and JavaScript** that displa
 ## 📂 Project Structure
 ```
 digital-clock/
-├── Digital World Clock/ # Project files (HTML, CSS, JS)
-├── LICENSE # MIT License
-└── README.md # Project documentation
+    ├── index.html    # Main HTML file
+    ├── style.css     # Styling
+    ├── script.js     # Clock logic
+    ├── LICENSE       # MIT License
+    └── README.md     # Project documentation
 ```
